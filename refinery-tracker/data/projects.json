@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "disclaimer": "初始数据依据当前对话已核查信息整理，尚未完整导入全部历史项目主表。Warri及Port Harcourt为存量炼厂重启合作进展，不计入净新增。页面刷新仅读取此JSON，不会自动联网核查。",
+  "records": [
+    {
+      "region": "非洲",
+      "country": "尼日利亚",
+      "project": "Warri炼厂",
+      "type": "重启＋技改",
+      "capacity": 0.0625,
+      "net_add": 0,
+      "previous": "MoU、技术评估",
+      "current": "2026-12-04签署合作协议；正式协议、融资及工程计划待核实",
+      "target": "待核实",
+      "date": "2026-12-04",
+      "status": "合作协议",
+      "source": "https://www.nnpcgroup.com/insights/press-release-nnpc-sanjiang-new-future-consortium-advance-proposed-technical-equity-partnership-for-warri-port-harcourt-refineries",
+      "note": "存量设计产能恢复潜力，不计入净新增；合作协议不等于FID或开工。"
+    },
+    {
+      "region": "非洲",
+      "country": "尼日利亚",
+      "project": "Port Harcourt炼厂",
+      "type": "重启＋技改",
+      "capacity": 0.105,
+      "net_add": 0,
+      "previous": "MoU、技术评估",
+      "current": "2026-12-04签署合作协议；正式协议、融资及工程计划待核实",
+      "target": "待核实",
+      "date": "2026-12-04",
+      "status": "合作协议",
+      "source": "https://www.nnpcgroup.com/insights/press-release-nnpc-sanjiang-new-future-consortium-advance-proposed-technical-equity-partnership-for-warri-port-harcourt-refineries",
+      "note": "存量设计产能恢复潜力，不计入净新增；合作协议不等于FID或开工。"
+    },
+    {
+      "region": "南亚",
+      "country": "印度",
+      "project": "Panipat炼厂扩能",
+      "type": "扩能",
+      "capacity": 0.25,
+      "net_add": 0.1,
+      "previous": "工程进度94.0%",
+      "current": "截至2026-09-30工程进度95.0%；机械完工及商业运行待进一步公告",
+      "target": "2026年12月（原目标，待核实）",
+      "date": "2026-09-30",
+      "status": "在建",
+      "source": "https://www.iocl.com/admin/uploads/IOCL_Investor_Presentation_FY26-27Q2.pdf",
+      "note": "工程进度不等同机械完工。"
+    },
+    {
+      "region": "南亚",
+      "country": "印度",
+      "project": "Gujarat炼厂扩能",
+      "type": "扩能",
+      "capacity": 0.18,
+      "net_add": 0.043,
+      "previous": "工程进度89.2%",
+      "current": "截至2026-09-30工程进度90.1%；机械完工及商业运行待进一步公告",
+      "target": "2026年12月（原目标，待核实）",
+      "date": "2026-09-30",
+      "status": "在建",
+      "source": "https://www.iocl.com/admin/uploads/IOCL_Investor_Presentation_FY26-27Q2.pdf",
+      "note": "扩建后产能及净新增口径沿用此前跟踪表，需以最新项目公告复核。"
+    },
+    {
+      "region": "南亚",
+      "country": "印度",
+      "project": "Barauni炼厂扩能",
+      "type": "扩能",
+      "capacity": 0.09,
+      "net_add": 0.03,
+      "previous": "工程进度91.6%",
+      "current": "截至2026-09-30工程进度92.5%；机械完工及商业运行待进一步公告",
+      "target": "2026年12月（原目标，待核实）",
+      "date": "2026-09-30",
+      "status": "在建",
+      "source": "https://www.iocl.com/admin/uploads/IOCL_Investor_Presentation_FY26-27Q2.pdf",
+      "note": "扩建后产能及净新增口径沿用此前跟踪表，需以最新项目公告复核。"
+    }
+  ]
+}
