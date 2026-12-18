@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "asOf": "2026-12-06",
   "updatedAt": "2026-12-18",
-  "disclaimer": "12月18日恢复历史底稿。年份存在分歧的项目需复核，规划、重启与凝析油项目单列跟踪，记录数不代表确定投产数量。",
+  "disclaimer": "12月18日对照截图（跳过两行表头连续编号）：93行对应80条跟踪记录，另有5条其他历史记录。可搜索“截图数据行”核对。年份及项目边界待核实，条数不代表确定投产数。",
   "records": [
     {
       "id": "p1",
@@ -18,7 +18,7 @@
       "date": "待核实",
       "status": "已投产／试车",
       "source": "https://www.downstreamdownload.com/data/new-build-refineries",
-      "note": "与历史退出产能存在置换关系；不按两套装置合计0.200全部计净新增。",
+      "note": "与历史退出产能存在置换关系；不按两套装置合计0.200全部计净新增。 【截图数据行 1】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -36,7 +36,7 @@
       "date": "待核实",
       "status": "投产状态待核实",
       "source": "https://www.downstreamdownload.com/data/new-build-refineries",
-      "note": "按新增CDU能力记录；项目级最新验收公告待补。",
+      "note": "按新增CDU能力记录；项目级最新验收公告待补。 【截图数据行 2】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -54,7 +54,7 @@
       "date": "待核实",
       "status": "投产状态待核实",
       "source": "https://www.downstreamdownload.com/data/new-build-refineries",
-      "note": "以资料所列新增能力为准，待公司公告复核。",
+      "note": "以资料所列新增能力为准，待公司公告复核。 【截图数据行 3】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -72,7 +72,7 @@
       "date": "2026-09-14",
       "status": "在建",
       "source": "https://storagecurve.com/refined-products/world/refining-capacity/",
-      "note": "避免与盘锦其他炼化项目重复统计；净新增待核实。",
+      "note": "避免与盘锦其他炼化项目重复统计；净新增待核实。 【截图数据行 9】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -90,7 +90,7 @@
       "date": "待核实",
       "status": "在建／产能口径待核实",
       "source": "https://www.downstreamdownload.com/data/new-build-refineries",
-      "note": "历史主表已提示2024年12月开工，不再列为纯规划待FID。",
+      "note": "历史主表已提示2024年12月开工，不再列为纯规划待FID。 【截图数据行 23】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -108,7 +108,7 @@
       "date": "待核实",
       "status": "待核实",
       "source": "https://www.downstreamdownload.com/data/new-build-refineries",
-      "note": "与福建其他炼化规划需核对项目边界。",
+      "note": "与福建其他炼化规划需核对项目边界。 【截图数据行 52】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -126,7 +126,7 @@
       "date": "待核实",
       "status": "规划／项目边界待核实",
       "source": "https://www.downstreamdownload.com/data/new-build-refineries",
-      "note": "疑似与鲁油鲁炼项目重复，暂作待核实记录，不计入汇总。",
+      "note": "疑似与鲁油鲁炼项目重复，暂作待核实记录，不计入汇总。 【截图数据行 53】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -144,7 +144,7 @@
       "date": "2026-07-04",
       "status": "已投产",
       "source": "https://www.hindustanpetroleum.com/hp-refineries",
-      "note": "与此前HPCL Rajasthan名称统一为Barmer，不重复建档。",
+      "note": "与此前HPCL Rajasthan名称统一为Barmer，不重复建档。 【截图数据行 5】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -162,7 +162,7 @@
       "date": "2026-10-30",
       "status": "在建",
       "source": "https://www.iocl.com/admin/uploads/IOCL_Investor_Presentation_FY26-27Q2.pdf",
-      "note": "工程进度不等于机械完工。",
+      "note": "工程进度不等于机械完工。 【截图数据行 6】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -180,7 +180,7 @@
       "date": "2026-10-30",
       "status": "在建",
       "source": "https://www.iocl.com/admin/uploads/IOCL_Investor_Presentation_FY26-27Q2.pdf",
-      "note": "扩建后约36万桶/日；采用项目库历史净增口径。",
+      "note": "扩建后约36万桶/日；采用项目库历史净增口径。 【截图数据行 7】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -198,7 +198,7 @@
       "date": "2026-10-30",
       "status": "在建",
       "source": "https://www.iocl.com/admin/uploads/IOCL_Investor_Presentation_FY26-27Q2.pdf",
-      "note": "此前项目表采用扩建后约19.1万桶/日口径；净新增约6万桶/日待复核。",
+      "note": "此前项目表采用扩建后约19.1万桶/日口径；净新增约6万桶/日待复核。 【截图数据行 8】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -216,7 +216,7 @@
       "date": "待核实",
       "status": "在建",
       "source": "https://www.downstreamdownload.com/data/new-build-refineries",
-      "note": "以公开项目数据库所列产能及进度为线索，需公司公告复核。",
+      "note": "以公开项目数据库所列产能及进度为线索，需公司公告复核。 【截图数据行 10】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -234,7 +234,7 @@
       "date": "待核实",
       "status": "规划",
       "source": "https://www.downstreamdownload.com/data/new-build-refineries",
-      "note": "不得与既有Cauvery炼厂存量产能重复计入。",
+      "note": "不得与既有Cauvery炼厂存量产能重复计入。 【截图数据行 18、24】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -252,7 +252,7 @@
       "date": "待核实",
       "status": "在建／待核实",
       "source": "https://www.downstreamdownload.com/data/new-build-refineries",
-      "note": "沿用历史主表记录，待补原始公告。",
+      "note": "沿用历史主表记录，待补原始公告。 【截图数据行 38】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -270,7 +270,7 @@
       "date": "2026-12-04",
       "status": "规划",
       "source": "https://refineryprojects.com/",
-      "note": "与SASA等项目不同，属于大型长期规划；净增量取决于最终方案。",
+      "note": "与SASA等项目不同，属于大型长期规划；净增量取决于最终方案。 【截图数据行 43】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -288,7 +288,7 @@
       "date": "2026-12-04",
       "status": "规划",
       "source": "https://refineryprojects.com/",
-      "note": "投产期待核实。",
+      "note": "投产期待核实。 【截图数据行 44】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -306,7 +306,7 @@
       "date": "待核实",
       "status": "规划／待核实",
       "source": "https://www.downstreamdownload.com/data/new-build-refineries",
-      "note": "与Ratnagiri及其他印度西海岸规划项目边界需核对。",
+      "note": "与Ratnagiri及其他印度西海岸规划项目边界需核对。 【截图数据行 66】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -324,7 +324,7 @@
       "date": "待核实",
       "status": "在建",
       "source": "https://www.downstreamdownload.com/data/new-build-refineries",
-      "note": "净新增按此前主表口径，需用公司披露复核。",
+      "note": "净新增按此前主表口径，需用公司披露复核。 【截图数据行 17、26】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -342,7 +342,7 @@
       "date": "待核实",
       "status": "规划／待核实",
       "source": "https://www.downstreamdownload.com/data/new-build-refineries",
-      "note": "原计划与俄方合作，不能按原投产年份直接计入。",
+      "note": "原计划与俄方合作，不能按原投产年份直接计入。 【截图数据行 40】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -360,7 +360,7 @@
       "date": "待核实",
       "status": "试车／投产状态待核实",
       "source": "https://www.downstreamdownload.com/data/new-build-refineries",
-      "note": "扩建后约36万桶/日，净增约10万桶/日口径待复核。",
+      "note": "扩建后约36万桶/日，净增约10万桶/日口径待复核。 【截图数据行 12、19】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -378,7 +378,7 @@
       "date": "待核实",
       "status": "在建／进度待核实",
       "source": "https://www.downstreamdownload.com/data/new-build-refineries",
-      "note": "项目融资、施工进度和投产日期仍需官方确认。",
+      "note": "项目融资、施工进度和投产日期仍需官方确认。 【截图数据行 49】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -396,7 +396,7 @@
       "date": "待核实",
       "status": "规划",
       "source": "https://www.downstreamdownload.com/data/new-build-refineries",
-      "note": "待核实FID和工程状态。",
+      "note": "待核实FID和工程状态。 【截图数据行 60】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -414,7 +414,7 @@
       "date": "待核实",
       "status": "规划",
       "source": "https://www.downstreamdownload.com/data/new-build-refineries",
-      "note": "须核实是否属于替代或扩能，暂不将毛产能等同净增。",
+      "note": "须核实是否属于替代或扩能，暂不将毛产能等同净增。 【截图数据行 61、87】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -432,7 +432,7 @@
       "date": "待核实",
       "status": "规划",
       "source": "https://www.downstreamdownload.com/data/new-build-refineries",
-      "note": "保留长期项目，不纳入确定性投产预测。",
+      "note": "保留长期项目，不纳入确定性投产预测。 【截图数据行 62、90】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -450,7 +450,7 @@
       "date": "待核实",
       "status": "规划／待核实",
       "source": "https://www.downstreamdownload.com/data/new-build-refineries",
-      "note": "此前主表保留项目。",
+      "note": "此前主表保留项目。 【截图数据行 39、88】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -468,7 +468,7 @@
       "date": "2026-12-04",
       "status": "设计／待核实",
       "source": "https://refineryprojects.com/",
-      "note": "第三方数据库容量字段存在疑似单位错误，暂不用于产能合计。",
+      "note": "第三方数据库容量字段存在疑似单位错误，暂不用于产能合计。 【截图数据行 63】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -486,7 +486,7 @@
       "date": "待核实",
       "status": "规划",
       "source": "https://www.downstreamdownload.com/data/new-build-refineries",
-      "note": "FID、融资和建设进度待核实。",
+      "note": "FID、融资和建设进度待核实。 【截图数据行 64】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -504,7 +504,7 @@
       "date": "待核实",
       "status": "在建／投产状态待核实",
       "source": "https://www.downstreamdownload.com/data/new-build-refineries",
-      "note": "凝析油分馏装置与常规原油炼厂分开统计。",
+      "note": "凝析油分馏装置与常规原油炼厂分开统计。 【截图数据行 4】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -522,7 +522,7 @@
       "date": "待核实",
       "status": "在建／复工后状态待核实",
       "source": "https://www.downstreamdownload.com/data/new-build-refineries",
-      "note": "项目重启施工不等于炼厂重启运营。",
+      "note": "项目重启施工不等于炼厂重启运营。 【截图数据行 15、32】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -540,7 +540,7 @@
       "date": "待核实",
       "status": "在建／试车状态待核实",
       "source": "https://www.downstreamdownload.com/data/new-build-refineries",
-      "note": "一期与二期能力分开记录。",
+      "note": "一期与二期能力分开记录。 【截图数据行 13、22】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -558,7 +558,7 @@
       "date": "待核实",
       "status": "待核实",
       "source": "https://storagecurve.com/refined-products/world/refining-capacity/",
-      "note": "二期按总能力与一期扣减后估算，净增需核实。",
+      "note": "二期按总能力与一期扣减后估算，净增需核实。 【截图数据行 35】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -576,7 +576,7 @@
       "date": "待核实",
       "status": "规划",
       "source": "https://www.downstreamdownload.com/data/new-build-refineries",
-      "note": "投产年份为公开项目数据库目标，待官方确认。",
+      "note": "投产年份为公开项目数据库目标，待官方确认。 【截图数据行 33】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -594,7 +594,7 @@
       "date": "待核实",
       "status": "规划",
       "source": "https://www.downstreamdownload.com/data/new-build-refineries",
-      "note": "与Cabinda、Lobito独立项目，保留待核实。",
+      "note": "与Cabinda、Lobito独立项目，保留待核实。 【截图数据行 36、74】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -612,7 +612,7 @@
       "date": "待核实",
       "status": "规划",
       "source": "https://www.downstreamdownload.com/data/new-build-refineries",
-      "note": "融资、EPC及开工状态待核实。",
+      "note": "融资、EPC及开工状态待核实。 【截图数据行 34】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -648,7 +648,7 @@
       "date": "2026-12-04",
       "status": "合作协议",
       "source": "https://www.nnpcgroup.com/insights/press-release-nnpc-sanjiang-new-future-consortium-advance-proposed-technical-equity-partnership-for-warri-port-harcourt-refineries",
-      "note": "存量设计产能恢复，不计净新增。",
+      "note": "存量设计产能恢复，不计净新增。 【截图数据行 70】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -666,7 +666,7 @@
       "date": "2026-12-04",
       "status": "合作协议",
       "source": "https://www.nnpcgroup.com/insights/press-release-nnpc-sanjiang-new-future-consortium-advance-proposed-technical-equity-partnership-for-warri-port-harcourt-refineries",
-      "note": "存量设计产能恢复，不计净新增。",
+      "note": "存量设计产能恢复，不计净新增。 【截图数据行 71】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -684,7 +684,7 @@
       "date": "待核实",
       "status": "规划",
       "source": "https://www.downstreamdownload.com/data/new-build-refineries",
-      "note": "不同公开来源项目规模不一致，暂按待核实列示。",
+      "note": "不同公开来源项目规模不一致，暂按待核实列示。 【截图数据行 69】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -702,7 +702,7 @@
       "date": "2026-12-04",
       "status": "前期建设／待核实",
       "source": "https://www.marketscreener.com/news/dangote-to-begin-construction-of-16-billion-east-africa-refinery-in-kenya-ce785ad2db80f126",
-      "note": "约70万桶/日为此前报道规划口径，须以政府及项目公司文件确认。",
+      "note": "约70万桶/日为此前报道规划口径，须以政府及项目公司文件确认。 【截图数据行 54】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -720,7 +720,7 @@
       "date": "2026-12-04",
       "status": "规划",
       "source": "https://refineryprojects.com/",
-      "note": "需核实项目是否为原油炼厂及其一次加工能力。",
+      "note": "需核实项目是否为原油炼厂及其一次加工能力。 【截图数据行 55】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -738,7 +738,7 @@
       "date": "2026-12-04",
       "status": "规划",
       "source": "https://refineryprojects.com/",
-      "note": "与现有SAR炼厂扩建关系待核实。",
+      "note": "与现有SAR炼厂扩建关系待核实。 【截图数据行 56】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -756,7 +756,7 @@
       "date": "2026-12-04",
       "status": "规划",
       "source": "https://refineryprojects.com/",
-      "note": "规划项目，不计入确定性供给。",
+      "note": "规划项目，不计入确定性供给。 【截图数据行 57】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -774,7 +774,7 @@
       "date": "2026-12-04",
       "status": "规划",
       "source": "https://refineryprojects.com/",
-      "note": "容量未披露，不计入产能汇总。",
+      "note": "容量未披露，不计入产能汇总。 【截图数据行 72】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -792,7 +792,7 @@
       "date": "待核实",
       "status": "规划",
       "source": "https://www.downstreamdownload.com/data/new-build-refineries",
-      "note": "与Unity项目区分，避免混同。",
+      "note": "与Unity项目区分，避免混同。 【截图数据行 58、73】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -810,7 +810,7 @@
       "date": "待核实",
       "status": "规划／延期风险",
       "source": "https://www.downstreamdownload.com/data/new-build-refineries",
-      "note": "IEA 2026年报告亦将其列为未来新增项目，但提示投产时间可能继续推迟。",
+      "note": "IEA 2026年报告亦将其列为未来新增项目，但提示投产时间可能继续推迟。 【截图数据行 30】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -828,7 +828,7 @@
       "date": "待核实",
       "status": "规划",
       "source": "https://www.downstreamdownload.com/data/new-build-refineries",
-      "note": "待政府或NOC公告核实。",
+      "note": "待政府或NOC公告核实。 【截图数据行 59】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -846,7 +846,7 @@
       "date": "待核实",
       "status": "FEED／待核实",
       "source": "https://www.downstreamdownload.com/data/new-build-refineries",
-      "note": "此前主表净新增口径约0.065亿吨/年，需核实是否包含装置升级重复统计。",
+      "note": "此前主表净新增口径约0.065亿吨/年，需核实是否包含装置升级重复统计。 【截图数据行 50】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -854,8 +854,8 @@
       "id": "p49",
       "region": "南美",
       "country": "巴西",
-      "project": "Replan／Revap项目",
-      "type": "扩能／技改",
+      "project": "Replan／Revap扩能",
+      "type": "扩能",
       "capacity": null,
       "net_add": null,
       "previous": "规划／技改",
@@ -864,7 +864,7 @@
       "date": "待核实",
       "status": "待核实",
       "source": "https://www.downstreamdownload.com/data/new-build-refineries",
-      "note": "不纳入净新增汇总，等待Petrobras项目公告。",
+      "note": "不纳入净新增汇总，等待Petrobras项目公告。 【截图数据行 45】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -882,7 +882,7 @@
       "date": "2026-12-04",
       "status": "规划",
       "source": "https://refineryprojects.com/",
-      "note": "保留观察但不计入2025—2030投产增量；与同址石化项目去重。",
+      "note": "保留观察但不计入2025—2030投产增量；与同址石化项目去重。 【截图数据行 76】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -918,7 +918,7 @@
       "date": "待核实",
       "status": "规划",
       "source": "https://www.downstreamdownload.com/data/new-build-refineries",
-      "note": "与Gwadar项目分开，须核实是否同一投资倡议。",
+      "note": "与Gwadar项目分开，须核实是否同一投资倡议。 【截图数据行 67】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -936,7 +936,7 @@
       "date": "待核实",
       "status": "规划",
       "source": "https://www.downstreamdownload.com/data/new-build-refineries",
-      "note": "与Khalifa Point项目可能存在不同方案或重复提案，暂不合计。",
+      "note": "与Khalifa Point项目可能存在不同方案或重复提案，暂不合计。 【截图数据行 68】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -954,7 +954,7 @@
       "date": "待核实",
       "status": "取消／搁置待核实",
       "source": "https://www.downstreamdownload.com/data/new-build-refineries",
-      "note": "保留历史记录，净新增计0，不纳入在建项目。",
+      "note": "保留历史记录，净新增计0，不纳入在建项目。 【截图数据行 77】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -972,7 +972,7 @@
       "date": "待核实",
       "status": "规划",
       "source": "https://www.downstreamdownload.com/data/new-build-refineries",
-      "note": "规划可信度较低，标记待核实。",
+      "note": "规划可信度较低，标记待核实。 【截图数据行 41】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -990,7 +990,7 @@
       "date": "待核实",
       "status": "停滞",
       "source": "https://www.downstreamdownload.com/data/new-build-refineries",
-      "note": "不计入确定性新增，保留停滞历史。",
+      "note": "不计入确定性新增，保留停滞历史。 【截图数据行 42】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -1008,7 +1008,7 @@
       "date": "待核实",
       "status": "规划",
       "source": "https://www.downstreamdownload.com/data/new-build-refineries",
-      "note": "不直接纳入常规原油一次加工能力汇总，需核实原料及装置口径。",
+      "note": "不直接纳入常规原油一次加工能力汇总，需核实原料及装置口径。 【截图数据行 65】",
       "confirmed": false,
       "checkedAt": "2026-12-06"
     },
@@ -1025,7 +1025,7 @@
       "date": "待核实",
       "status": "待核实",
       "source": "https://storagecurve.com/refined-products/world/refining-capacity/",
-      "note": "历史记录或公开线索，需逐项核查，不计入确定性预测",
+      "note": "历史记录或公开线索，需逐项核查，不计入确定性预测 【截图数据行 47】",
       "confirmed": false,
       "checkedAt": "2026-12-06",
       "id": "legacy56"
@@ -1043,7 +1043,7 @@
       "date": "2025-09-22",
       "status": "待核实",
       "source": "",
-      "note": "历史记录或公开线索，需逐项核查，不计入确定性预测",
+      "note": "历史记录或公开线索，需逐项核查，不计入确定性预测 【截图数据行 51】",
       "confirmed": false,
       "checkedAt": "2026-12-06",
       "id": "legacy57"
@@ -1061,7 +1061,7 @@
       "date": "待核实",
       "status": "待核实",
       "source": "https://storagecurve.com/refined-products/world/refining-capacity/",
-      "note": "历史记录或公开线索，需逐项核查，不计入确定性预测",
+      "note": "历史记录或公开线索，需逐项核查，不计入确定性预测 【截图数据行 25】",
       "confirmed": false,
       "checkedAt": "2026-12-06",
       "id": "legacy58"
@@ -1079,7 +1079,7 @@
       "date": "2026-01-05",
       "status": "待核实",
       "source": "https://storagecurve.com/refined-products/world/refining-capacity/",
-      "note": "历史记录或公开线索，需逐项核查，不计入确定性预测",
+      "note": "历史记录或公开线索，需逐项核查，不计入确定性预测 【截图数据行 21】",
       "confirmed": false,
       "checkedAt": "2026-12-06",
       "id": "legacy59"
@@ -1097,7 +1097,7 @@
       "date": "2026-08-26",
       "status": "待核实",
       "source": "",
-      "note": "历史记录或公开线索，需逐项核查，不计入确定性预测",
+      "note": "历史记录或公开线索，需逐项核查，不计入确定性预测 【截图数据行 48】",
       "confirmed": false,
       "checkedAt": "2026-12-06",
       "id": "legacy60"
@@ -1133,7 +1133,7 @@
       "date": "待核实",
       "status": "待核实",
       "source": "",
-      "note": "历史记录或公开线索，需逐项核查，不计入确定性预测",
+      "note": "历史记录或公开线索，需逐项核查，不计入确定性预测 【截图数据行 89】",
       "confirmed": false,
       "checkedAt": "2026-12-06",
       "id": "legacy62"
@@ -1169,7 +1169,7 @@
       "date": "待核实",
       "status": "待核实",
       "source": "",
-      "note": "历史记录或公开线索，需逐项核查，不计入确定性预测",
+      "note": "历史记录或公开线索，需逐项核查，不计入确定性预测 【截图数据行 46】",
       "confirmed": false,
       "checkedAt": "2026-12-06",
       "id": "legacy64"
@@ -1187,7 +1187,7 @@
       "date": "2026-07-30",
       "status": "待核实",
       "source": "",
-      "note": "历史记录或公开线索，需逐项核查，不计入确定性预测",
+      "note": "历史记录或公开线索，需逐项核查，不计入确定性预测 【截图数据行 78】",
       "confirmed": false,
       "checkedAt": "2026-12-06",
       "id": "legacy65"
@@ -1205,7 +1205,7 @@
       "date": "2026-12-02",
       "status": "待核实",
       "source": "https://corporate.exxonmobil.com/locations/united-states/baytown/newsroom/2026/a-2-million-pound-milestone-for-baytowns-refinery-reconfiguration",
-      "note": "历史记录或公开线索，需逐项核查，不计入确定性预测",
+      "note": "历史记录或公开线索，需逐项核查，不计入确定性预测 【截图数据行 79】",
       "confirmed": false,
       "checkedAt": "2026-12-06",
       "id": "legacy66"
@@ -1223,7 +1223,7 @@
       "date": "2026-12-05",
       "status": "待核实",
       "source": "https://pmnewsnigeria.com/2026/12/05/dangote-considers-building-700000bpd-refinery-in-egypt/",
-      "note": "历史记录或公开线索，需逐项核查，不计入确定性预测",
+      "note": "历史记录或公开线索，需逐项核查，不计入确定性预测 【截图数据行 80】",
       "confirmed": false,
       "checkedAt": "2026-12-06",
       "id": "legacy67"
@@ -1239,7 +1239,7 @@
       "target": "2026—2027",
       "current": "扩能时间待确认",
       "previous": "历史补录",
-      "note": "历史底稿，未复核",
+      "note": "历史底稿，未复核 【截图数据行 11、20、27】",
       "date": "待核实",
       "source": null,
       "confirmed": false,
@@ -1256,7 +1256,7 @@
       "target": "2027—2028",
       "current": "历史表年份冲突",
       "previous": "历史补录",
-      "note": "历史底稿，未复核",
+      "note": "历史底稿，未复核 【截图数据行 14、31】",
       "date": "待核实",
       "source": null,
       "confirmed": false,
@@ -1273,7 +1273,7 @@
       "target": "2027—2028",
       "current": "设计能力与重启时间待核实",
       "previous": "历史补录",
-      "note": "历史底稿，未复核",
+      "note": "历史底稿，未复核 【截图数据行 16】",
       "date": "待核实",
       "source": null,
       "confirmed": false,
@@ -1290,7 +1290,7 @@
       "target": "2027",
       "current": "两项目合计约6万桶/日，暂不拆分",
       "previous": "历史补录",
-      "note": "历史底稿，未复核",
+      "note": "历史底稿，未复核 【截图数据行 28】",
       "date": "待核实",
       "source": null,
       "confirmed": false,
@@ -1307,7 +1307,7 @@
       "target": "2027",
       "current": "两项目合计约6万桶/日，暂不拆分",
       "previous": "历史补录",
-      "note": "历史底稿，未复核",
+      "note": "历史底稿，未复核 【截图数据行 29】",
       "date": "待核实",
       "source": null,
       "confirmed": false,
@@ -1324,7 +1324,7 @@
       "target": "2025—2026",
       "current": "需核对2024年揭幕与投产节点",
       "previous": "历史补录",
-      "note": "历史底稿，未复核",
+      "note": "历史底稿，未复核 【截图数据行 81】",
       "date": "待核实",
       "source": null,
       "confirmed": false,
@@ -1341,7 +1341,7 @@
       "target": "2027",
       "current": "增量0.013至0.015，需排除2026年已实现部分",
       "previous": "历史补录",
-      "note": "历史底稿，未复核",
+      "note": "历史底稿，未复核 【截图数据行 82】",
       "date": "待核实",
       "source": null,
       "confirmed": false,
@@ -1358,7 +1358,7 @@
       "target": "2027",
       "current": "商业运行及项目重叠待核实",
       "previous": "历史补录",
-      "note": "历史底稿，未复核",
+      "note": "历史底稿，未复核 【截图数据行 83】",
       "date": "待核实",
       "source": null,
       "confirmed": false,
@@ -1375,7 +1375,7 @@
       "target": "2027",
       "current": "商业运行及项目重叠待核实",
       "previous": "历史补录",
-      "note": "历史底稿，未复核",
+      "note": "历史底稿，未复核 【截图数据行 84】",
       "date": "待核实",
       "source": null,
       "confirmed": false,
@@ -1392,7 +1392,7 @@
       "target": "2027",
       "current": "商业运行及项目重叠待核实",
       "previous": "历史补录",
-      "note": "历史底稿，未复核",
+      "note": "历史底稿，未复核 【截图数据行 85】",
       "date": "待核实",
       "source": null,
       "confirmed": false,
@@ -1409,7 +1409,7 @@
       "target": "2028",
       "current": "FID及融资待核实",
       "previous": "历史补录",
-      "note": "历史底稿，未复核",
+      "note": "历史底稿，未复核 【截图数据行 86】",
       "date": "待核实",
       "source": null,
       "confirmed": false,
@@ -1426,7 +1426,7 @@
       "target": "待定",
       "current": "项目边界和新增炼能待核实",
       "previous": "历史补录",
-      "note": "历史底稿，未复核",
+      "note": "历史底稿，未复核 【截图数据行 91】",
       "date": "待核实",
       "source": null,
       "confirmed": false,
@@ -1443,7 +1443,7 @@
       "target": "待定",
       "current": "项目边界和新增炼能待核实",
       "previous": "历史补录",
-      "note": "历史底稿，未复核",
+      "note": "历史底稿，未复核 【截图数据行 92】",
       "date": "待核实",
       "source": null,
       "confirmed": false,
@@ -1460,7 +1460,7 @@
       "target": "待定",
       "current": "项目边界和新增炼能待核实",
       "previous": "历史补录",
-      "note": "历史底稿，未复核",
+      "note": "历史底稿，未复核 【截图数据行 93】",
       "date": "待核实",
       "source": null,
       "confirmed": false,
@@ -1480,6 +1480,40 @@
       "note": "历史底稿，未复核",
       "date": "待核实",
       "source": null,
+      "confirmed": false,
+      "status": "待核实"
+    },
+    {
+      "id": "audit84",
+      "region": "南亚",
+      "country": "印度",
+      "project": "BPCL Ramayapatnam",
+      "type": "新建",
+      "capacity": 0.09,
+      "net_add": null,
+      "target": "2032（原表列2027）",
+      "current": "截图进度栏预计2032年，需核对与Nellore项目关系，暂不合计",
+      "previous": "历史补录",
+      "note": "历史底稿待复核 【截图数据行 37】",
+      "source": null,
+      "date": "待核实",
+      "confirmed": false,
+      "status": "待核实"
+    },
+    {
+      "id": "audit85",
+      "region": "南美",
+      "country": "巴西",
+      "project": "Replan／Revap其他技改",
+      "type": "技改",
+      "capacity": null,
+      "net_add": 0,
+      "target": "待定",
+      "current": "与扩能分列，不增加一次加工能力",
+      "previous": "历史补录",
+      "note": "历史底稿待复核 【截图数据行 75】",
+      "source": null,
+      "date": "待核实",
       "confirmed": false,
       "status": "待核实"
     }
