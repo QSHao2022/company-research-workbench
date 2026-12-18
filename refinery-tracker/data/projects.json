@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "asOf": "2026-12-06",
-  "updatedAt": "2026-12-06",
-  "disclaimer": "历史项目恢复及去重工作库；所有记录仍需逐项原始公告核验，不能直接作为确定性供给预测。未知值不等于零。",
+  "updatedAt": "2026-12-18",
+  "disclaimer": "12月18日恢复历史底稿。年份存在分歧的项目需复核，规划、重启与凝析油项目单列跟踪，记录数不代表确定投产数量。",
   "records": [
     {
       "id": "p1",
@@ -1027,7 +1027,8 @@
       "source": "https://storagecurve.com/refined-products/world/refining-capacity/",
       "note": "历史记录或公开线索，需逐项核查，不计入确定性预测",
       "confirmed": false,
-      "checkedAt": "2026-12-06"
+      "checkedAt": "2026-12-06",
+      "id": "legacy56"
     },
     {
       "region": "中国",
@@ -1044,7 +1045,8 @@
       "source": "",
       "note": "历史记录或公开线索，需逐项核查，不计入确定性预测",
       "confirmed": false,
-      "checkedAt": "2026-12-06"
+      "checkedAt": "2026-12-06",
+      "id": "legacy57"
     },
     {
       "region": "南亚",
@@ -1061,7 +1063,8 @@
       "source": "https://storagecurve.com/refined-products/world/refining-capacity/",
       "note": "历史记录或公开线索，需逐项核查，不计入确定性预测",
       "confirmed": false,
-      "checkedAt": "2026-12-06"
+      "checkedAt": "2026-12-06",
+      "id": "legacy58"
     },
     {
       "region": "南亚",
@@ -1078,7 +1081,8 @@
       "source": "https://storagecurve.com/refined-products/world/refining-capacity/",
       "note": "历史记录或公开线索，需逐项核查，不计入确定性预测",
       "confirmed": false,
-      "checkedAt": "2026-12-06"
+      "checkedAt": "2026-12-06",
+      "id": "legacy59"
     },
     {
       "region": "东南亚",
@@ -1095,7 +1099,8 @@
       "source": "",
       "note": "历史记录或公开线索，需逐项核查，不计入确定性预测",
       "confirmed": false,
-      "checkedAt": "2026-12-06"
+      "checkedAt": "2026-12-06",
+      "id": "legacy60"
     },
     {
       "region": "东南亚",
@@ -1112,7 +1117,8 @@
       "source": "",
       "note": "历史记录或公开线索，需逐项核查，不计入确定性预测",
       "confirmed": false,
-      "checkedAt": "2026-12-06"
+      "checkedAt": "2026-12-06",
+      "id": "legacy61"
     },
     {
       "region": "中东",
@@ -1129,7 +1135,8 @@
       "source": "",
       "note": "历史记录或公开线索，需逐项核查，不计入确定性预测",
       "confirmed": false,
-      "checkedAt": "2026-12-06"
+      "checkedAt": "2026-12-06",
+      "id": "legacy62"
     },
     {
       "region": "非洲",
@@ -1146,7 +1153,8 @@
       "source": "",
       "note": "历史记录或公开线索，需逐项核查，不计入确定性预测",
       "confirmed": false,
-      "checkedAt": "2026-12-06"
+      "checkedAt": "2026-12-06",
+      "id": "legacy63"
     },
     {
       "region": "南美",
@@ -1163,7 +1171,8 @@
       "source": "",
       "note": "历史记录或公开线索，需逐项核查，不计入确定性预测",
       "confirmed": false,
-      "checkedAt": "2026-12-06"
+      "checkedAt": "2026-12-06",
+      "id": "legacy64"
     },
     {
       "region": "北美",
@@ -1180,7 +1189,8 @@
       "source": "",
       "note": "历史记录或公开线索，需逐项核查，不计入确定性预测",
       "confirmed": false,
-      "checkedAt": "2026-12-06"
+      "checkedAt": "2026-12-06",
+      "id": "legacy65"
     },
     {
       "region": "北美",
@@ -1197,7 +1207,8 @@
       "source": "https://corporate.exxonmobil.com/locations/united-states/baytown/newsroom/2026/a-2-million-pound-milestone-for-baytowns-refinery-reconfiguration",
       "note": "历史记录或公开线索，需逐项核查，不计入确定性预测",
       "confirmed": false,
-      "checkedAt": "2026-12-06"
+      "checkedAt": "2026-12-06",
+      "id": "legacy66"
     },
     {
       "region": "非洲",
@@ -1214,8 +1225,266 @@
       "source": "https://pmnewsnigeria.com/2026/12/05/dangote-considers-building-700000bpd-refinery-in-egypt/",
       "note": "历史记录或公开线索，需逐项核查，不计入确定性预测",
       "confirmed": false,
-      "checkedAt": "2026-12-06"
+      "checkedAt": "2026-12-06",
+      "id": "legacy67"
+    },
+    {
+      "id": "restored68",
+      "region": "东南亚",
+      "country": "新加坡",
+      "project": "Aster Pulau Bukom",
+      "type": "凝析油分馏",
+      "capacity": null,
+      "net_add": 0.03,
+      "target": "2026—2027",
+      "current": "扩能时间待确认",
+      "previous": "历史补录",
+      "note": "历史底稿，未复核",
+      "date": "待核实",
+      "source": null,
+      "confirmed": false,
+      "status": "待核实"
+    },
+    {
+      "id": "restored69",
+      "region": "非洲",
+      "country": "尼日利亚",
+      "project": "Koko",
+      "type": "新建",
+      "capacity": 0.015,
+      "net_add": 0.015,
+      "target": "2027—2028",
+      "current": "历史表年份冲突",
+      "previous": "历史补录",
+      "note": "历史底稿，未复核",
+      "date": "待核实",
+      "source": null,
+      "confirmed": false,
+      "status": "待核实"
+    },
+    {
+      "id": "restored70",
+      "region": "北美",
+      "country": "美国",
+      "project": "Valero Houston",
+      "type": "重启",
+      "capacity": 0.082,
+      "net_add": 0,
+      "target": "2027—2028",
+      "current": "设计能力与重启时间待核实",
+      "previous": "历史补录",
+      "note": "历史底稿，未复核",
+      "date": "待核实",
+      "source": null,
+      "confirmed": false,
+      "status": "待核实"
+    },
+    {
+      "id": "restored71",
+      "region": "北美",
+      "country": "美国",
+      "project": "Marathon Garyville",
+      "type": "扩能",
+      "capacity": null,
+      "net_add": null,
+      "target": "2027",
+      "current": "两项目合计约6万桶/日，暂不拆分",
+      "previous": "历史补录",
+      "note": "历史底稿，未复核",
+      "date": "待核实",
+      "source": null,
+      "confirmed": false,
+      "status": "待核实"
+    },
+    {
+      "id": "restored72",
+      "region": "北美",
+      "country": "美国",
+      "project": "Chevron Pascagoula",
+      "type": "扩能",
+      "capacity": null,
+      "net_add": null,
+      "target": "2027",
+      "current": "两项目合计约6万桶/日，暂不拆分",
+      "previous": "历史补录",
+      "note": "历史底稿，未复核",
+      "date": "待核实",
+      "source": null,
+      "confirmed": false,
+      "status": "待核实"
+    },
+    {
+      "id": "restored73",
+      "region": "中东",
+      "country": "巴林",
+      "project": "Sitra / Bapco",
+      "type": "扩能",
+      "capacity": 0.203,
+      "net_add": 0.057,
+      "target": "2025—2026",
+      "current": "需核对2024年揭幕与投产节点",
+      "previous": "历史补录",
+      "note": "历史底稿，未复核",
+      "date": "待核实",
+      "source": null,
+      "confirmed": false,
+      "status": "待核实"
+    },
+    {
+      "id": "restored74",
+      "region": "中东",
+      "country": "阿曼",
+      "project": "Duqm",
+      "type": "去瓶颈",
+      "capacity": 0.128,
+      "net_add": null,
+      "target": "2027",
+      "current": "增量0.013至0.015，需排除2026年已实现部分",
+      "previous": "历史补录",
+      "note": "历史底稿，未复核",
+      "date": "待核实",
+      "source": null,
+      "confirmed": false,
+      "status": "待核实"
+    },
+    {
+      "id": "restored75",
+      "region": "中东",
+      "country": "伊朗",
+      "project": "Persian Gulf Star 第四列",
+      "type": "凝析油分馏",
+      "capacity": 0.06,
+      "net_add": 0.06,
+      "target": "2027",
+      "current": "商业运行及项目重叠待核实",
+      "previous": "历史补录",
+      "note": "历史底稿，未复核",
+      "date": "待核实",
+      "source": null,
+      "confirmed": false,
+      "status": "待核实"
+    },
+    {
+      "id": "restored76",
+      "region": "中东",
+      "country": "伊朗",
+      "project": "South Adish / Siraf",
+      "type": "凝析油分馏",
+      "capacity": 0.03,
+      "net_add": 0.03,
+      "target": "2027",
+      "current": "商业运行及项目重叠待核实",
+      "previous": "历史补录",
+      "note": "历史底稿，未复核",
+      "date": "待核实",
+      "source": null,
+      "confirmed": false,
+      "status": "待核实"
+    },
+    {
+      "id": "restored77",
+      "region": "中东",
+      "country": "伊朗",
+      "project": "Aftab",
+      "type": "凝析油分馏",
+      "capacity": 0.03,
+      "net_add": 0.03,
+      "target": "2027",
+      "current": "商业运行及项目重叠待核实",
+      "previous": "历史补录",
+      "note": "历史底稿，未复核",
+      "date": "待核实",
+      "source": null,
+      "confirmed": false,
+      "status": "待核实"
+    },
+    {
+      "id": "restored78",
+      "region": "中东",
+      "country": "伊拉克",
+      "project": "Haditha",
+      "type": "新建",
+      "capacity": 0.01,
+      "net_add": 0.01,
+      "target": "2028",
+      "current": "FID及融资待核实",
+      "previous": "历史补录",
+      "note": "历史底稿，未复核",
+      "date": "待核实",
+      "source": null,
+      "confirmed": false,
+      "status": "待核实"
+    },
+    {
+      "id": "restored79",
+      "region": "中东",
+      "country": "沙特",
+      "project": "SAMREF Yanbu升级",
+      "type": "炼化项目",
+      "capacity": null,
+      "net_add": null,
+      "target": "待定",
+      "current": "项目边界和新增炼能待核实",
+      "previous": "历史补录",
+      "note": "历史底稿，未复核",
+      "date": "待核实",
+      "source": null,
+      "confirmed": false,
+      "status": "待核实"
+    },
+    {
+      "id": "restored80",
+      "region": "中东",
+      "country": "沙特",
+      "project": "Yanbu进一步扩能",
+      "type": "炼化项目",
+      "capacity": null,
+      "net_add": null,
+      "target": "待定",
+      "current": "项目边界和新增炼能待核实",
+      "previous": "历史补录",
+      "note": "历史底稿，未复核",
+      "date": "待核实",
+      "source": null,
+      "confirmed": false,
+      "status": "待核实"
+    },
+    {
+      "id": "restored81",
+      "region": "中东",
+      "country": "阿联酋",
+      "project": "Fujairah炼化",
+      "type": "炼化项目",
+      "capacity": null,
+      "net_add": null,
+      "target": "待定",
+      "current": "项目边界和新增炼能待核实",
+      "previous": "历史补录",
+      "note": "历史底稿，未复核",
+      "date": "待核实",
+      "source": null,
+      "confirmed": false,
+      "status": "待核实"
+    },
+    {
+      "id": "restored82",
+      "region": "东亚",
+      "country": "中国",
+      "project": "大连 WEPEC",
+      "type": "退出",
+      "capacity": null,
+      "net_add": -0.1,
+      "target": "2025",
+      "current": "12月16日底稿，退出口径待核实",
+      "previous": "历史补录",
+      "note": "历史底稿，未复核",
+      "date": "待核实",
+      "source": null,
+      "confirmed": false,
+      "status": "待核实"
     }
   ],
-  "datePolicy": "信息日期为可追溯原始资料的发布日期，不以本次数据库刷新日替代；未找到可核验项目级发布日期的记录保留待核实。全库核查日期为2026-12-06。"
+  "datePolicy": "信息日期为可追溯原始资料的发布日期，不以本次数据库刷新日替代；未找到可核验项目级发布日期的记录保留待核实。全库核查日期为2026-12-06。",
+  "lastCheck": null,
+  "logs": []
 }
