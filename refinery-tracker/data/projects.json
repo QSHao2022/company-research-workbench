@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "asOf": "2026-12-06",
-  "updatedAt": "2026-12-18",
+  "asOf": "2026-12-19",
+  "updatedAt": "2026-12-19",
   "disclaimer": "12月18日对照截图（跳过两行表头连续编号）：93行对应80条跟踪记录，另有5条其他历史记录。可搜索“截图数据行”核对。年份及项目边界待核实，条数不代表确定投产数。",
   "records": [
     {
@@ -1516,9 +1516,35 @@
       "date": "待核实",
       "confirmed": false,
       "status": "待核实"
+    },
+    {
+      "id": "az-sumgayit-socar-20261216",
+      "region": "欧洲／西亚",
+      "country": "阿塞拜疆",
+      "project": "SOCAR Sumgayit炼化一体化项目",
+      "type": "新建／替代",
+      "capacity": 0.068,
+      "net_add": 0,
+      "previous": "未入表",
+      "current": "SOCAR授予Fluor项目管理咨询合同，开展FEED成果复核、项目成本验证、EPC招标管理并为FID作准备；新炼厂拟替代巴库Heydar Aliyev炼厂",
+      "target": "待定",
+      "date": "2026-12-16",
+      "status": "FEED复核／FID准备",
+      "source": "https://newsroom.fluor.com/news-releases/news-details/2026/Fluor-Awarded-Project-Management-Consulting-Contract-for-Integrated-Refinery-and-Petrochemical-Project-in-Azerbaijan/default.aspx",
+      "note": "Fluor称新厂产能与现有炼厂相当；按现有炼厂约680万吨/年折算0.068亿吨/年。属于置换项目，净新增暂记0；最终设计能力、FID和投产时间待SOCAR披露。",
+      "confirmed": true,
+      "checkedAt": "2026-12-19"
     }
   ],
-  "datePolicy": "信息日期为可追溯原始资料的发布日期，不以本次数据库刷新日替代；未找到可核验项目级发布日期的记录保留待核实。全库核查日期为2026-12-06。",
-  "lastCheck": null,
-  "logs": []
+  "datePolicy": "信息日期为可追溯原始资料的发布日期，不以本次数据库刷新日替代；未找到可核验项目级发布日期的记录保留待核实。全库核查日期为2026-12-19。",
+  "lastCheck": "2026-12-19",
+  "logs": [
+    {
+      "date": "2026-12-19",
+      "ids": [
+        "az-sumgayit-socar-20261216"
+      ],
+      "summary": "新增1条：阿塞拜疆SOCAR Sumgayit炼化一体化项目进入FEED复核、EPC招标管理和FID准备阶段；拟替代现有巴库炼厂，产能暂按0.068亿吨/年、净新增0处理。项目记录由85条增至86条；基准85个ID全部保留。"
+    }
+  ]
 }
