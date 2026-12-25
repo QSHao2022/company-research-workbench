@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "asOf": "2026-12-24",
-  "updatedAt": "2026-12-24",
+  "asOf": "2026-12-25",
+  "updatedAt": "2026-12-25",
   "disclaimer": "12月18日对照截图（跳过两行表头连续编号）：93行对应80条跟踪记录，另有5条其他历史记录。可搜索“截图数据行”核对。年份及项目边界待核实，条数不代表确定投产数。",
   "records": [
     {
@@ -355,14 +355,14 @@
       "capacity": 0.18,
       "net_add": 0.05,
       "previous": "建设／试车",
-      "current": "扩能项目，公开资料列2026年；需核对商业运行公告",
+      "current": "印尼能源部确认项目1月12日举行启用仪式，原油处理能力由26万增至36万桶/日。项目公司8月24日披露RFCC试车；10月23日当地媒体引述主管部长称工程完成度约99%，仍需技术调整和设备试车。全面商业运行日期待披露。",
       "target": "2026",
-      "date": "待核实",
-      "status": "试车／投产状态待核实",
-      "source": "https://www.downstreamdownload.com/data/new-build-refineries",
-      "note": "扩建后约36万桶/日，净增约10万桶/日口径待复核。 【截图数据行 12、19】",
+      "date": "2026-10-23",
+      "status": "分阶段试车／全面商业运行待核实",
+      "source": "https://ekonomi.bisnis.com/read/20261023/44/2015005/bahlil-sebut-rdmp-balikpapan-rampung-99-masih-ada-penyesuaian-teknis",
+      "note": "扩建后约36万桶/日，净增约10万桶/日口径待复核。 【截图数据行 12、19】 印尼能源部2026-01-12公告：https://esdm.go.id/id/media-center/arsip-berita/resmikan-pengembangan-kilang-balikpapan-presiden-prabowo-kita-mampu-mandiri-energi 。项目公司2026-08-24公告：https://kpb.pertamina.com/en/media/news/press-releases/balikpapan-rdmp-enters-rfcc-operational-testing-kpb-ensures-process-runs-with-strict-supervision 。 原记录（状态：试车／投产状态待核实｜信息日期：待核实｜来源：https://www.downstreamdownload.com/data/new-build-refineries｜进展：扩能项目，公开资料列2026年；需核对商业运行公告｜核查日：2026-12-06）。",
       "confirmed": false,
-      "checkedAt": "2026-12-06"
+      "checkedAt": "2026-12-25"
     },
     {
       "id": "p22",
@@ -535,14 +535,14 @@
       "capacity": 0.015,
       "net_add": 0.015,
       "previous": "在建",
-      "current": "一期约3万桶/日 topping 装置，分阶段建设",
+      "current": "Sonangol于12月21日确认，一期原油蒸馏装置2月21日投运，3月开始运营并于3月16日首批交付柴油。截至公告，累计向市场供应约11.02万吨炼油产品；一期设计原油加工能力3万桶/日。",
       "target": "2026",
-      "date": "待核实",
-      "status": "在建／试车状态待核实",
-      "source": "https://www.downstreamdownload.com/data/new-build-refineries",
-      "note": "一期与二期能力分开记录。 【截图数据行 13、22】",
-      "confirmed": false,
-      "checkedAt": "2026-12-06"
+      "date": "2026-12-21",
+      "status": "已投产／分阶段供应市场",
+      "source": "https://www.sonangol.co.ao/refinaria-de-cabinda-coloca-mais-de-110-mil-toneladas-de-combustivel-no-mercado/",
+      "note": "一期与二期能力分开记录。 【截图数据行 13、22】 原记录（状态：在建／试车状态待核实｜信息日期：待核实｜来源：https://www.downstreamdownload.com/data/new-build-refineries｜确认标记：false｜进展：一期约3万桶/日 topping 装置，分阶段建设｜核查日：2026-12-06）。",
+      "confirmed": true,
+      "checkedAt": "2026-12-25"
     },
     {
       "id": "p32",
@@ -553,14 +553,14 @@
       "capacity": 0.03,
       "net_add": 0.015,
       "previous": "规划／建设",
-      "current": "二期方案包含FCC、CCR及加氢处理，目标总能力约16万桶/日",
+      "current": "Gemcorp经Expansão于9月8日披露，二期拟增加3万桶/日，一、二期合计6万桶/日。安哥拉主管部门转述8月14日项目简报时称FEED进度60%；最新FEED完成及主体开工待进一步确认。",
       "target": "2027-2028",
-      "date": "待核实",
-      "status": "待核实",
-      "source": "https://storagecurve.com/refined-products/world/refining-capacity/",
-      "note": "二期按总能力与一期扣减后估算，净增需核实。 【截图数据行 35】",
+      "date": "2026-09-08",
+      "status": "FEED／主体施工待核实",
+      "source": "https://stg24.expansao.co.ao/empresas/detalhe/combustiveis-valem-apenas-143-da-producao-na-refinaria-de-cabinda-74492.html",
+      "note": "二期按总能力与一期扣减后估算，净增需核实。 【截图数据行 35】 安哥拉主管部门简报：https://mirempet.gov.ao/web/noticias/refinacao-petrolifera-regista-progressos 。扩建后总能力0.030亿吨/年，二期净新增0.015亿吨/年，一期另列。 原记录（状态：待核实｜信息日期：待核实｜来源：https://storagecurve.com/refined-products/world/refining-capacity/｜进展：二期方案包含FCC、CCR及加氢处理，目标总能力约16万桶/日｜核查日：2026-12-06）。",
       "confirmed": false,
-      "checkedAt": "2026-12-06"
+      "checkedAt": "2026-12-25"
     },
     {
       "id": "p33",
@@ -571,14 +571,14 @@
       "capacity": 0.1,
       "net_add": 0.1,
       "previous": "规划",
-      "current": "约20万桶/日项目，规划阶段",
-      "target": "2027",
-      "date": "待核实",
-      "status": "规划",
-      "source": "https://www.downstreamdownload.com/data/new-build-refineries",
-      "note": "投产年份为公开项目数据库目标，待官方确认。 【截图数据行 33】",
-      "confirmed": false,
-      "checkedAt": "2026-12-06"
+      "current": "安哥拉政府9月10日转述Sonangol董事长披露，炼厂实际建设进度约26%，预计2029年完工，到2029年底大部分设备拟安装完毕并具备启动条件。商业运行日期待披露。",
+      "target": "2029年（完工目标，原表2027年）",
+      "date": "2026-09-10",
+      "status": "在建",
+      "source": "https://governo.gov.ao/noticias/3115/governo/provincia-de-benguela/refinaria-do-lobito-vai-ter-complexo-petroquimico-para-produzir-derivados-do-petroleo",
+      "note": "投产年份为公开项目数据库目标，待官方确认。 【截图数据行 33】 原记录（状态：规划｜目标：2027｜信息日期：待核实｜来源：https://www.downstreamdownload.com/data/new-build-refineries｜确认标记：false｜进展：约20万桶/日项目，规划阶段｜核查日：2026-12-06）。",
+      "confirmed": true,
+      "checkedAt": "2026-12-25"
     },
     {
       "id": "p34",
@@ -1182,14 +1182,14 @@
       "capacity": 0,
       "net_add": -0.0725,
       "previous": "历史主表补录",
-      "current": "历史主表列已停运，待复核",
+      "current": "Valero于7月30日披露，Benicia炼厂2026年一季度开始分阶段停运，并于4月底完成全部加工装置闲置。EIA自2026年3月起将其移出月度可运营产能估计。",
       "target": "2026",
       "date": "2026-07-30",
-      "status": "待核实",
-      "source": "",
-      "note": "历史记录或公开线索，需逐项核查，不计入确定性预测 【截图数据行 78】",
-      "confirmed": false,
-      "checkedAt": "2026-12-06",
+      "status": "原油炼制已停止／装置全面闲置",
+      "source": "https://investorvalero.com/news/news-details/2026/Valero-Energy-Reports-Second-Quarter-2026-Results/default.aspx",
+      "note": "历史记录或公开线索，需逐项核查，不计入确定性预测 【截图数据行 78】 按EIA原油一次加工日历日产能14.5万桶/日沿用净减0.0725亿吨/年：https://www.eia.gov/TODAYINENERGY/detail.php?id=67807 。装置闲置与厂址再开发分别跟踪。 原记录（状态：待核实｜来源：（空）｜确认标记：false｜进展：历史主表列已停运，待复核｜核查日：2026-12-06）。",
+      "confirmed": true,
+      "checkedAt": "2026-12-25",
       "id": "legacy65"
     },
     {
@@ -1718,9 +1718,20 @@
       "checkedAt": "2026-12-24"
     }
   ],
-  "datePolicy": "信息日期为可追溯原始资料的发布日期，不以本次数据库刷新日替代；未找到可核验项目级发布日期的记录保留待核实。全库核查日期为2026-12-24。",
-  "lastCheck": "2026-12-24",
+  "datePolicy": "信息日期为可追溯原始资料的发布日期，不以本次数据库刷新日替代；未找到可核验项目级发布日期的记录保留待核实。全库核查日期为2026-12-25。",
+  "lastCheck": "2026-12-25",
   "logs": [
+    {
+      "date": "2026-12-25",
+      "ids": [
+        "p31",
+        "p32",
+        "p33",
+        "p21",
+        "legacy65"
+      ],
+      "summary": "本次复核补录5条历史进展，项目数96→96。Cabinda一期由在建／试车待核实→2026年3月运营并开始出货；二期由待核实→FEED阶段，扩建后总能力由原描述16万桶/日纠正为6万桶/日，原表二期净新增0.015亿吨/年维持。Lobito由规划→在建，披露进度约26%，原表2027年→2029年完工目标。Balikpapan由试车／投产待核实→已举行启用仪式、分阶段试车，全面商业运行待核实。Valero Benicia由停运待复核→确认4月底完成加工装置闲置，净减维持0.0725亿吨/年。印度三厂及盘锦本轮沿用。基准85个ID及此前新增11个ID完整保留。"
+    },
     {
       "date": "2026-12-24",
       "ids": [
