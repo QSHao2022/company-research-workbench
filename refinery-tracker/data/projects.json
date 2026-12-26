@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "asOf": "2026-12-25",
-  "updatedAt": "2026-12-25",
+  "asOf": "2026-12-26",
+  "updatedAt": "2026-12-26",
   "disclaimer": "12月18日对照截图（跳过两行表头连续编号）：93行对应80条跟踪记录，另有5条其他历史记录。可搜索“截图数据行”核对。年份及项目边界待核实，条数不代表确定投产数。",
   "records": [
     {
@@ -604,17 +604,17 @@
       "country": "乌干达",
       "project": "Hoima／Kabaale炼厂",
       "type": "新建",
-      "capacity": 0.015,
-      "net_add": 0.015,
+      "capacity": 0.03,
+      "net_add": 0.03,
       "previous": "规划／推进",
-      "current": "约3万桶/日项目，公开项目库列规划",
-      "target": "2027",
-      "date": "待核实",
-      "status": "规划",
-      "source": "https://www.downstreamdownload.com/data/new-build-refineries",
-      "note": "融资、EPC及开工状态待核实。 【截图数据行 34】",
-      "confirmed": false,
-      "checkedAt": "2026-12-06"
+      "current": "乌干达国家石油公司（UNOC）项目页列设计原油加工6万桶/日及2030年投运目标。Reuters于2026年8月5日援引监管机构称，FID目标为2027年2月，基础工程已启动。投运取决于商业协议、融资及工程落实。",
+      "target": "2030年（目标，原表2027年）",
+      "date": "2026-08-05",
+      "status": "基础工程及协议准备／待FID",
+      "source": "https://uk.marketscreener.com/news/uganda-expects-oil-refinery-final-investment-decision-in-february-ce7f50dfdf80fe21",
+      "note": "融资、EPC及开工状态待核实。 【截图数据行 34】 UNOC项目页（未标发布日期，本轮核对）：https://unoc.com/unoc_project/refinery/ 。按项目库口径折算0.030亿吨/年。 原记录（项目产能为0.015，净新增为0.015，目标年份为2027，进展为约3万桶/日项目，公开项目库列规划，消息日期为待核实，状态为规划，来源为https://www.downstreamdownload.com/data/new-build-refineries，核实标记为false，核查日为2026-12-06）。",
+      "confirmed": true,
+      "checkedAt": "2026-12-26"
     },
     {
       "id": "p36",
@@ -643,14 +643,14 @@
       "capacity": 0.0625,
       "net_add": 0,
       "previous": "MoU、技术评估",
-      "current": "2026-12-04签署合作协议；正式协议、融资及工程计划待核实",
+      "current": "NNPC于12月15日披露，NNPC拟保留49%，Sanjiang–New Future联合体拟持51%。现场前期工作计划于2027年一季度启动，联合体拟于2月进场，FEED目标二季度完成。恢复商业运行日期待确认。",
       "target": "待核实",
-      "date": "2026-12-04",
-      "status": "合作协议",
-      "source": "https://www.nnpcgroup.com/insights/press-release-nnpc-sanjiang-new-future-consortium-advance-proposed-technical-equity-partnership-for-warri-port-harcourt-refineries",
-      "note": "存量设计产能恢复，不计净新增。 【截图数据行 70】",
-      "confirmed": false,
-      "checkedAt": "2026-12-06"
+      "date": "2026-12-15",
+      "status": "技术股权合作框架／待现场动员",
+      "source": "https://nnpcgroup.com/insights/press-statement-nnpc-limited-confirms-49-ownership-in-technical-equity-partnership-reveals-mobilisation-plan-for-warri-port-harcourt-refineries",
+      "note": "存量设计产能恢复，不计净新增。 【截图数据行 70】 原记录（进展为2026-12-04签署合作协议；正式协议、融资及工程计划待核实，消息日期为2026-12-04，状态为合作协议，来源为https://www.nnpcgroup.com/insights/press-release-nnpc-sanjiang-new-future-consortium-advance-proposed-technical-equity-partnership-for-warri-port-harcourt-refineries，核实标记为false，核查日为2026-12-06）。",
+      "confirmed": true,
+      "checkedAt": "2026-12-26"
     },
     {
       "id": "p38",
@@ -661,14 +661,14 @@
       "capacity": 0.105,
       "net_add": 0,
       "previous": "MoU、技术评估",
-      "current": "2026-12-04签署合作协议；正式协议、融资及工程计划待核实",
+      "current": "NNPC于12月15日披露，NNPC拟保留49%，Sanjiang–New Future联合体拟持51%。现场前期工作计划于2027年一季度启动，联合体拟于2月进场，FEED目标二季度完成。恢复商业运行日期待确认。",
       "target": "待核实",
-      "date": "2026-12-04",
-      "status": "合作协议",
-      "source": "https://www.nnpcgroup.com/insights/press-release-nnpc-sanjiang-new-future-consortium-advance-proposed-technical-equity-partnership-for-warri-port-harcourt-refineries",
-      "note": "存量设计产能恢复，不计净新增。 【截图数据行 71】",
-      "confirmed": false,
-      "checkedAt": "2026-12-06"
+      "date": "2026-12-15",
+      "status": "技术股权合作框架／待现场动员",
+      "source": "https://nnpcgroup.com/insights/press-statement-nnpc-limited-confirms-49-ownership-in-technical-equity-partnership-reveals-mobilisation-plan-for-warri-port-harcourt-refineries",
+      "note": "存量设计产能恢复，不计净新增。 【截图数据行 71】 原记录（进展为2026-12-04签署合作协议；正式协议、融资及工程计划待核实，消息日期为2026-12-04，状态为合作协议，来源为https://www.nnpcgroup.com/insights/press-release-nnpc-sanjiang-new-future-consortium-advance-proposed-technical-equity-partnership-for-warri-port-harcourt-refineries，核实标记为false，核查日为2026-12-06）。",
+      "confirmed": true,
+      "checkedAt": "2026-12-26"
     },
     {
       "id": "p39",
@@ -1472,17 +1472,18 @@
       "region": "东亚",
       "country": "中国",
       "project": "大连 WEPEC",
-      "type": "退出",
+      "type": "历史退出线索（归属纠正）",
       "capacity": null,
-      "net_add": -0.1,
-      "target": "2025",
-      "current": "12月16日底稿，退出口径待核实",
+      "net_add": null,
+      "target": "2025年（原底稿退出年份，已纠正）",
+      "current": "《大连日报》2026年2月17日报道，大连西太平洋石化（WEPEC）千万吨级常减压装置在运行。2025年6月30日停工的千万吨级常减压装置属于中石油大连石化老厂区，详见单列记录。",
       "previous": "历史补录",
-      "note": "历史底稿，未复核",
-      "date": "待核实",
-      "source": null,
-      "confirmed": false,
-      "status": "待核实"
+      "note": "历史底稿，未复核 大连发布2025-06-30原始通报：https://m.thepaper.cn/newsDetail_forward_31069486 。 原记录（类型为退出，净新增为-0.1，目标年份为2025，进展为12月16日底稿，退出口径待核实，消息日期为待核实，状态为待核实，来源为空，核实标记为false）。",
+      "date": "2026-02-17",
+      "source": "https://dalian.runsky.com/2026-02/17/content_6270059.html",
+      "confirmed": true,
+      "status": "原退出归属错误／不计退出",
+      "checkedAt": "2026-12-26"
     },
     {
       "id": "audit84",
@@ -1716,11 +1717,59 @@
       "note": "现有炼厂配套制氢装置技改。原油一次加工净增量未披露，暂不纳入炼能汇总。FID、施工及投用日期待披露。",
       "confirmed": true,
       "checkedAt": "2026-12-24"
+    },
+    {
+      "id": "kg-junda-kara-balta-fuel-upgrade-20261222",
+      "region": "中亚",
+      "country": "吉尔吉斯斯坦",
+      "project": "中大石油（Junda）卡拉巴尔塔炼厂油品升级",
+      "type": "技改",
+      "capacity": 0.008,
+      "net_add": 0,
+      "previous": "未入表",
+      "current": "吉尔吉斯斯坦国家投资局确认，2026年12月22日完成油品升级项目建设安装工程交接，后续进入启动调试阶段。",
+      "target": "待定（商业投用）",
+      "date": "2026-12-22",
+      "status": "安装工程交接／待调试",
+      "source": "https://invest.gov.kg/en/news/21241",
+      "note": "0.008亿吨/年为既有炼厂设计规模，来源为国家投资局2026-11-11通报：https://invest.gov.kg/en/news/21194 。本期为欧4／欧5油品质量升级，未披露原油一次加工扩容，净新增暂记0。",
+      "confirmed": true,
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "id": "cn-petrochina-dalian-old-site-cdu-exit-20250630",
+      "region": "东亚",
+      "country": "中国",
+      "project": "中石油大连石化老厂区最后一套常减压装置停产",
+      "type": "退出",
+      "capacity": 0.1,
+      "net_add": -0.1,
+      "previous": "原底稿误归入大连WEPEC",
+      "current": "大连发布确认，2025年6月30日，老厂区最后一套1000万吨/年常减压装置停工，老厂区全面停产。隆众2026年12月2日报道拟阶段性恢复该装置，实际复产待核实。",
+      "target": "2025",
+      "date": "2025-06-30",
+      "status": "已停产／阶段性复产待核实",
+      "source": "https://m.thepaper.cn/newsDetail_forward_31069486",
+      "note": "0.10亿吨/年仅对应本次明确停工的最后一套装置。2026-12-02复产线索：https://nenghua.mysteel.com/a/26120215/6CB6F871F56DB39D.html 。大连西太（WEPEC）原历史行保留，移出退出汇总。",
+      "confirmed": true,
+      "checkedAt": "2026-12-26"
     }
   ],
-  "datePolicy": "信息日期为可追溯原始资料的发布日期，不以本次数据库刷新日替代；未找到可核验项目级发布日期的记录保留待核实。全库核查日期为2026-12-25。",
-  "lastCheck": "2026-12-25",
+  "datePolicy": "信息日期为可追溯原始资料的发布日期，不以本次数据库刷新日替代；未找到可核验项目级发布日期的记录保留待核实。全库核查日期为2026-12-26。",
+  "lastCheck": "2026-12-26",
   "logs": [
+    {
+      "date": "2026-12-26",
+      "ids": [
+        "p35",
+        "p37",
+        "p38",
+        "restored82",
+        "kg-junda-kara-balta-fuel-upgrade-20261222",
+        "cn-petrochina-dalian-old-site-cdu-exit-20250630"
+      ],
+      "summary": "新增2条、更新4条，项目数96→98。中大石油油品技改由未入表→12月22日完成安装交接、待调试，原油一次加工净新增暂记0。Hoima设计产能及规划净新增0.015→0.030亿吨/年，投运目标2027年→2030年，FID目标2027年2月。Warri、Port Harcourt由合作协议→补录49%／51%股权安排和2027年一季度前期工作，均为存量复产。大连WEPEC退出待核实→归属纠正，原净减0.10亿吨/年改列中石油大连石化老厂最后一套常减压装置2025年停工，阶段性复产待核实。印度三厂及盘锦沿用。Reuters 12月25日报道俄罗斯部分炼厂投用新装置，厂名及新增能力未披露，未计入项目汇总。基准85个ID及此前新增11个ID完整保留。"
+    },
     {
       "date": "2026-12-25",
       "ids": [
